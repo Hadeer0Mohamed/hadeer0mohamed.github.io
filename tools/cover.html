@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Cairo", sans-serif; color: #2B2622;
+    background:
+      radial-gradient(55% 80% at 22% 45%, #FBDDB4 0%, transparent 70%),
+      #F7EEE1;
+    display: flex; align-items: center; gap: 64px; padding: 0 84px;
+    position: relative;
+  }
+  .bar { position: absolute; inset: 0 0 auto 0; height: 14px; background: #7B9163; }
+  .text { flex: 1; }
+  .tag {
+    display: inline-block; direction: ltr;
+    font-size: 26px; font-weight: 800; color: #7B9163; letter-spacing: 1px;
+  }
+  h1 { font-size: 104px; font-weight: 900; line-height: 1.25; margin-top: 4px; }
+  .bio { margin-top: 18px; font-size: 27px; line-height: 1.6; color: #6E655B; direction: ltr; text-align: right; }
+  .url {
+    margin-top: 30px; display: inline-block; direction: ltr;
+    font-size: 26px; font-weight: 800; color: #FFFDF9; background: #2B2622;
+    padding: 10px 26px; border-radius: 999px;
+  }
+  .photo {
+    width: 380px; height: 380px; border-radius: 50%; flex: none;
+    border: 10px solid #7B9163; object-fit: cover; object-position: 50% 30%;
+    box-shadow: 0 24px 60px rgba(123,145,99,.4);
+    background: #FFFDF9;
+  }
+</style>
+</head>
+<body>
+  <div class="bar"></div>
+  <div class="text">
+    <span class="tag">&lt;/&gt; 3al-Qahwa</span>
+    <h1>هديريات برمجية</h1>
+    <p class="bio">Senior Product Engineer @ Teama<br>Front-End Lead | Creator of 3al-Qahwa</p>
+    <span class="url">hadeer0mohamed.github.io</span>
+  </div>
+  <img class="photo" src="../avatar.jpg" onerror="this.src='../favicon.svg'" alt="">
+</body>
+</html>
